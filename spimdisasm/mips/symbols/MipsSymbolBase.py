@@ -627,7 +627,8 @@ class SymbolBase(common.ElementBase):
         symAlignmentShift = self.contextSym.alignmentShift
 
         if symAlignmentShift is not None:
-            return self._getAlignDirectiveStr(symAlignmentShift, i)
+            if i == 0:
+                return self._getAlignDirectiveStr(symAlignmentShift, i)
         elif self.isDouble(i):
             if i == 0:
                 shiftValue = common.GlobalConfig.COMPILER.value.prevAlign_double

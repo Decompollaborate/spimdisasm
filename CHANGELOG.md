@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Avoid duplicated align directives on user-provided align values when the
+  symbol's size is many times the size of the directive value.
+
 ## [1.42.4] - 2026-08-06
 
 ### Fixed
