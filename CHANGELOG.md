@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.42.5] - 2026-11-30
+
+### Fixed
+
+- Avoid duplicated align directives on user-provided align values when the
+  symbol's size is many times the size of the directive value.
+  - Fixes #211
+
 ## [1.42.4] - 2026-08-06
 
 ### Fixed
@@ -2109,8 +2117,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Version 1.0.0
 
-[unreleased]: https://github.com/Decompollaborate/spimdisasm/compare/1.42.4...HEAD
+[unreleased]: https://github.com/Decompollaborate/spimdisasm/compare/1.42.5...HEAD
 
+[1.42.5]: https://github.com/Decompollaborate/spimdisasm/compare/1.42.4...1.42.5
 [1.42.4]: https://github.com/Decompollaborate/spimdisasm/compare/1.42.3...1.42.4
 [1.42.3]: https://github.com/Decompollaborate/spimdisasm/compare/1.42.2...1.42.3
 [1.42.2]: https://github.com/Decompollaborate/spimdisasm/compare/1.42.1...1.42.2
