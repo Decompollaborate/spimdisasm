@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import dataclasses
 import struct
-from collections.abc import Generator
+from collections.abc import Iterator
 
 from .. import common
 
@@ -43,7 +43,7 @@ class Elf32ProgramHeaders:
             programHeaderEntry = Elf32ProgramHeaderEntry.fromBytearray(array_of_bytes, phoff + i * 0x20)
             self.headers.append(programHeaderEntry)
 
-    def __iter__(self) -> Generator[Elf32ProgramHeaderEntry, None, None]:
+    def __iter__(self) -> Iterator[Elf32ProgramHeaderEntry]:
         yield from self.headers
 
     def __len__(self) -> int:
