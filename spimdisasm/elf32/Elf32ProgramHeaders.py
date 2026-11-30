@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import dataclasses
 import struct
-from typing import Generator
+from collections.abc import Generator
 
 from .. import common
 
@@ -44,8 +44,7 @@ class Elf32ProgramHeaders:
             self.headers.append(programHeaderEntry)
 
     def __iter__(self) -> Generator[Elf32ProgramHeaderEntry, None, None]:
-        for entry in self.headers:
-            yield entry
+        yield from self.headers
 
     def __len__(self) -> int:
         return len(self.headers)

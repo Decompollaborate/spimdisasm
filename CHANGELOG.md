@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.43.0] - 2026-11-30
+
 ### Added
 
 - Add `SNC` compiler option.
@@ -2124,8 +2126,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Version 1.0.0
 
-[unreleased]: https://github.com/Decompollaborate/spimdisasm/compare/1.42.5...HEAD
+[unreleased]: https://github.com/Decompollaborate/spimdisasm/compare/1.43.0...HEAD
 
+[1.43.0]: https://github.com/Decompollaborate/spimdisasm/compare/1.42.5...1.43.0
 [1.42.5]: https://github.com/Decompollaborate/spimdisasm/compare/1.42.4...1.42.5
 [1.42.4]: https://github.com/Decompollaborate/spimdisasm/compare/1.42.3...1.42.4
 [1.42.3]: https://github.com/Decompollaborate/spimdisasm/compare/1.42.2...1.42.3
